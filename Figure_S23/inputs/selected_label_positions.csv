@@ -1,0 +1,55 @@
+strain,contrast,orthofinder_orthogroup,source_symbol,reference_label,label,label_x,label_y,label_note
+Halomonas,D55_vs_B55,OG0001995,fliF,fliF,fliF,-3,10.3,Display label follows the source gene symbol.
+Halomonas,D55_vs_B55,OG0000565,yliI,yliI,yliI,4.0,12.5,Display label follows the source gene symbol.
+Halomonas,D55_vs_B55,OG0001394,ahpF,ahpF,ahpF,6.0,13.2,Display label follows the source gene symbol.
+Halomonas,D55_vs_B55,OG0000834,katG,katG,katG,6.0,12.1,Display label follows the source gene symbol.
+Halomonas,D55_vs_B55,OG0001872,tctC,tctC,tctC,7.0,10.2,Display label follows the source gene symbol.
+Psychrobacter,D55_vs_B55,OG0000450,grxC,grxC,grxC,2.2,11.3,Display label follows the source gene symbol.
+Psychrobacter,D55_vs_B55,OG0001901,atoE,atoE,atoE,4.6,12.0,Display label follows the source gene symbol.
+Psychrobacter,D55_vs_B55,OG0000453,mmsA,mmsA,mmsA,6.4,11.5,Display label follows the source gene symbol.
+Psychrobacter,D55_vs_B55,OG0001854,katE,katE,katE,2.4,8.4,Display label follows the source gene symbol.
+Aequorivita,D55_vs_B55,OG0000696,pitA,pitA,pitA,3.8,9.0,Display label follows the source gene symbol.
+Aequorivita,D55_vs_B55,OG0000634,bcp,bcp,bcp,2.4,7.7,Display label follows the source gene symbol.
+Aequorivita,D55_vs_B55,OG0001503,TC.FEV.OM,fhuE,TC.FEV.OM,5.6,7.2,"The source annotation supports TC.FEV.OM (K02014), without a specific fhuE assignment."
+Aequorivita,D55_vs_B55,OG0000012,mexL,mexL,mexL,2.8,5.5,Display label follows the source gene symbol.
+Sphingopyxis,D55_vs_B55,OG0000565,yliI,yliI,yliI,3.1,17.7,Display label follows the source gene symbol.
+Sphingopyxis,D55_vs_B55,OG0001232,gor,gor,gor,3.1,15.1,Display label follows the source gene symbol.
+Sphingopyxis,D55_vs_B55,OG0000242,bepA,bepA,bepA,3.1,14.0,Display label follows the source gene symbol.
+Sphingopyxis,D55_vs_B55,OG0000335,pspC,pspC,pspC,3.1,12.8,Display label follows the source gene symbol.
+Sphingopyxis,D55_vs_B55,OG0001997,fliI,fliI,fliI,-2.1,7.3,Display label follows the source gene symbol.
+Halomonas,D55_vs_D0,OG0001285,fliC,fliC,fliC,-3.6,13.0,Display label follows the source gene symbol.
+Halomonas,D55_vs_D0,OG0001862,lolA,lolA,lolA,2.1,13.6,Display label follows the source gene symbol.
+Halomonas,D55_vs_D0,OG0000565,yliI,yliI,yliI,4.0,13.45,Display label follows the source gene symbol.
+Halomonas,D55_vs_D0,OG0000834,katG,katG,katG,4.1,12.2,Display label follows the source gene symbol.
+Halomonas,D55_vs_D0,OG0000239,lpxC-fabZ,lpxC-fabZ,lpxC,4.1,8.5,Shortened display label for the source symbol lpxC-fabZ.
+Psychrobacter,D55_vs_D0,OG0000527,ftsI,ftsI,ftsI,1.1,10.5,Display label follows the source gene symbol.
+Psychrobacter,D55_vs_D0,OG0000898,sucC,sucC,sucC,3.1,12.7,Display label follows the source gene symbol.
+Psychrobacter,D55_vs_D0,OG0002196,nuoJ,nuoJ,nuoJ,4.1,11.7,Display label follows the source gene symbol.
+Psychrobacter,D55_vs_D0,OG0000647,hutH,hutH,hutH,4.2,7.9,Display label follows the source gene symbol.
+Aequorivita,D55_vs_D0,OG0000543,dnaN,dnaN,dnaN,1.4,9.3,Display label follows the source gene symbol.
+Aequorivita,D55_vs_D0,OG0001545,ptrB,ptrB,ptrB,0.5,7.6,Display label follows the source gene symbol.
+Aequorivita,D55_vs_D0,OG0000037,actP,actP,actP,2.1,5.9,Display label follows the source gene symbol.
+Aequorivita,D55_vs_D0,OG0000798,aroA,aroA,aroA,2.2,4.7,Display label follows the source gene symbol.
+Sphingopyxis,D55_vs_D0,OG0000280,pilQ,pilQ,pilQ,-4.1,18.0,Display label follows the source gene symbol.
+Sphingopyxis,D55_vs_D0,OG0001232,gor,gor,gor,0.8,17.0,Display label follows the source gene symbol.
+Sphingopyxis,D55_vs_D0,OG0001394,ahpF,ahpF,ahpF,6.1,18.0,Display label follows the source gene symbol.
+Sphingopyxis,D55_vs_D0,OG0000335,pspC,pspC,pspC,6.1,13.6,Display label follows the source gene symbol.
+Sphingopyxis,D55_vs_D0,OG0002215,gene3115,alpha/beta hydrolase,"alpha/beta
+hydrolase",4.6,10.8,Display label follows the annotated protein product.
+Halomonas,B55_vs_B0,OG0001285,fliC,fliC,fliC,-6.4,13.3,Display label follows the source gene symbol.
+Halomonas,B55_vs_B0,OG0002037,zwf,zwf,zwf,3.8,9.1,Display label follows the source gene symbol.
+Halomonas,B55_vs_B0,OG0001398,xdhC,xdhC,xdhC,4.1,7.9,Display label follows the source gene symbol.
+Halomonas,B55_vs_B0,OG0000123,por,por,por,2.3,5.9,Display label follows the source gene symbol.
+Psychrobacter,B55_vs_B0,OG0000724,atpB,atpB,atpB,1.3,11.1,Display label follows the source gene symbol.
+Psychrobacter,B55_vs_B0,OG0001324,mreC,mreC,mreC,0.9,7.8,Display label follows the source gene symbol.
+Psychrobacter,B55_vs_B0,OG0001902,dacB,dacB,dacB,3.2,7.3,Display label follows the source gene symbol.
+Psychrobacter,B55_vs_B0,OG0000012,mexL,mexL,mexL,3.2,6.0,Display label follows the source gene symbol.
+Aequorivita,B55_vs_B0,OG0000543,dnaN,dnaN,dnaN,0.5,8.0,Display label follows the source gene symbol.
+Aequorivita,B55_vs_B0,OG0000816,clpP,clpP,clpP,2.1,7.6,Display label follows the source gene symbol.
+Aequorivita,B55_vs_B0,OG0000723,atpH,atpH,atpH,3.7,8.0,Display label follows the source gene symbol.
+Aequorivita,B55_vs_B0,OG0001729,creD,creD,creD,4.5,5.8,Display label follows the source gene symbol.
+Sphingopyxis,B55_vs_B0,OG0001285,fliC,fliC,fliC,-8.0,22.7,Display label follows the source gene symbol.
+Sphingopyxis,B55_vs_B0,OG0000831,radA,radA,radA,3.1,20.1,Display label follows the source gene symbol.
+Sphingopyxis,B55_vs_B0,OG0002075,cyoA,cyoA,cyoA,2.2,18.4,Display label follows the source gene symbol.
+Sphingopyxis,B55_vs_B0,OG0002271,blaI,blaI,blaI,0.9,16.8,Display label follows the source gene symbol.
+Sphingopyxis,B55_vs_B0,OG0000130,czcC,czcC,czcC,0.1,14.7,Display label follows the source gene symbol.
